@@ -11,6 +11,8 @@ Events can be given priority values. During runEvent() the event with highest pr
 
 A mechanism is implemented that will allow the game and other cards in play to "stop" an event from occurring.  This is called an eventCheck and is called automatically by Theah when you queue an event through Theah::queueEvent().  You can (and should) also call eventCheck in response to a user action before queuing the event.  This will automatically create an exception that is bubbled back to the user, showing immediate effect that the action is not allowed.  Likewise, any state changes or database modifications are rolled back after this exception is thrown.
 
+## Event List
+
 The following are events that currently exist and how to use them:
 
 ### EventTransition
