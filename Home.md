@@ -4,8 +4,9 @@ Wiki for 7th Sea: City of Five Sails Board Game Area adaptation.
 
 [[Folder Structure | Folder-Structure]]
 
-[[Events]]
+[[Class Naming | Class-Naming]]
 
+[[Image Requirements | Image-Requirements ]]
 
 ### Implementing Cards
 [[Implementing a Scheme Card | Implementing-A-Scheme-Card]]
@@ -17,3 +18,7 @@ Wiki for 7th Sea: City of Five Sails Board Game Area adaptation.
 [[Implementing an Attachment Card | ImplementingAttachmentCard]]
 
 [[Implementing a Risk Card | ImplementingRiskCard]]
+
+### Event System
+
+[[Events]]
