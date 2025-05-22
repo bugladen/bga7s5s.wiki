@@ -1,7 +1,7 @@
 To implement a scheme card:
 1. Save the image for the card the proper set [[directory | Folder-Structure]]. Ensure that the image is [[sized correctly | Image-Requirements ]].
 1. Create a new PHP file in the proper set [[directory | Folder-Structure]]
-1. In the new PHP file, create a class with the proper name that inherits from the existing Scheme class
+1. In the new PHP file, create a class with the [[proper name | Class-Naming]]. It must extend the Scheme class
 1. Using the card as a reference, set the properties of the new class as illustrated below
 1. Ensure that `parent::__construct()` is called.
 1. Add any necessary Action classes
