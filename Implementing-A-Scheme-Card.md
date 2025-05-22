@@ -1,5 +1,3 @@
-# Implementing a Scheme Card
-
 To implement a scheme card:
 1. Create a new PHP file in the proper set directory
 2. Create a class with the proper name that inherits from the existing Scheme class
