@@ -11,13 +11,13 @@ Wiki for 7th Sea: City of Five Sails Board Game Area adaptation.
 ### Implementing Cards
 [[Implementing a Scheme Card | Implementing-A-Scheme-Card]]
 
-[[Implementing a Leader Card | ImplementingLeaderCard]]
+[[Implementing a Leader Card | Implementing-A-Leader-Card]]
 
-[[Implementing a Character Card | ImplementingCharacterCard]]
+[[Implementing a Character Card | Implementing-A-Character-Card]]
 
-[[Implementing an Attachment Card | ImplementingAttachmentCard]]
+[[Implementing an Attachment Card | Implementing-An-Attachment-Card]]
 
-[[Implementing a Risk Card | ImplementingRiskCard]]
+[[Implementing a Risk Card | Implementing-A-Risk-Card]]
 
 ### Event System
 
