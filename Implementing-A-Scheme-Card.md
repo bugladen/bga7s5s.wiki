@@ -8,7 +8,7 @@ To implement a scheme card:
 1. Add any necessary Action classes.
 1. Add any necessary Reaction classes.
 
-Below is the Scheme _Armed and Marshaled_ and its starting class definition, before the code for the effects and Action have been added.
+Below is the Scheme _Armed and Marshaled_ and its starting class definition - the code for the effects and Action still need to be added.
 
 <img src="https://github.com/user-attachments/assets/d20d9a9c-e077-4e62-9080-1170b7af5c4a" width="500px">
 
