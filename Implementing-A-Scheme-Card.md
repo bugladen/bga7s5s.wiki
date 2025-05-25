@@ -3,12 +3,12 @@ To implement a scheme card:
 1. Create a new PHP file in the proper [[location | Folder-Structure]].
 1. In the new PHP file, create a class with the [[proper name | Class-Naming]]. It must extend the Scheme class.
 1. Using the card as a reference, set the properties of the new class as illustrated below.
-1. Ensure that `parent::__construct()` is called.
+1. Ensure that `parent::__construct()` is called from your constructor.
 1. Add any passive or forced reaction code.
 1. Add any necessary Action classes.
 1. Add any necessary Reaction classes.
 
-Below is the Scheme _Armed and Marshaled_ and its starting class definition, before the Action is added.
+Below is the Scheme _Armed and Marshaled_ and its starting class definition, before the code for the effects and Action have been added.
 
 <img src="https://github.com/user-attachments/assets/d20d9a9c-e077-4e62-9080-1170b7af5c4a" width="500px">
 
