@@ -10,7 +10,7 @@ To implement a Leader card:
 1. Add any necessary Technique classes.
 1. Add any necessary Maneuver classes.
 
-Below is the Scheme _Soline El Gato_ and its starting class definition, before the code for the effects and Reaction have been added.
+Below is the Leader card _Soline El Gato_ and its basic class definition - the code for the effects and Reaction still need to be added.
 
 <img src="https://github.com/user-attachments/assets/66b45e11-6ca6-4037-bc09-fa01a4e078e0" width="500px">
 
