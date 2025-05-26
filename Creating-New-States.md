@@ -1,6 +1,6 @@
 The BGA framework is a large state machine.  Every time a user action or decision has to be made, the state machine moves to a new state.  Therefore, there will be times when implementing a new card that a new state will have to be added to the 7s5s state definition.
 
-The overall states for 7s5s are stored in states.inc.php.  As the size of this file grew, I felt that set-specific states should be broken into their own files.  Therefore, no additional states should be added to states.inc.php unless it contributes to the overall generic flow of the game.  Instead, states for card actions and decisions should be placed in their own file, as described below:
+The overall states for 7s5s are stored in [states.inc.php](https://github.com/bugladen/bga7s5s/blob/8b1f8c85aebaf725aa8eda5afa17782b4ec84804/states.inc.php#L4).  As the size of this file grew, I felt that set-specific states should be broken into their own files.  Therefore, no additional states should be added to states.inc.php unless it contributes to the overall generic flow of the game.  Instead, states for card actions and decisions should be placed in their own file, as described below:
 
 | Set | File |
 | -- | -- |
