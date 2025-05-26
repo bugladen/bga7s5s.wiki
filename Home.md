@@ -19,6 +19,6 @@ Wiki for 7th Sea: City of Five Sails Board Game Area adaptation.
 
 [[Implementing a Risk Card | Implementing-A-Risk-Card]]
 
-### Event System
+[[Event System | Events]]
 
-[[Events]]
+[[ Creating New States | Creating New States ]]
