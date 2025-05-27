@@ -27,4 +27,10 @@ This tells use that Makepeace is from the Core set, and that he is card #92.
 ## Edge Cases
 There will be times when cards will have the same number and be from the same set.  A specific example is _Appealing to the People_ where there are two art versions.
 
-In this case we use class names _01159a and _01159b.  Future edge cases are expected to follow the same pattern.
+In this case we use class names _01159a and _01159b.
+
+Another edge case is _Henri Michelet_ and _Jean Urbain_, who were somehow given the same card number in the Core Set.
+
+In this case we use class names _01067a and _01067b respectively.
+
+Future edge cases are expected to follow the same pattern.
