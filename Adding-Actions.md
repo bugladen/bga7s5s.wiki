@@ -9,7 +9,7 @@ Actions are handled as separate classes attached to Characters.  To implement an
 
 ## Create Class File
 
-Create a file called `Action_XXXXX`, where X is the card number.  Place this file in the `modules\php\cards\actions\` folder.  Create a skeleton class like the one described below.
+Create a file called `Action_XXXXX.php`, where X is the card number.  Place this file in the `modules\php\cards\actions\` folder.  Create a skeleton class like the one described below.
 
 ```
 class Action_01180 extends CharacterAction
