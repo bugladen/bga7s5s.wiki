@@ -7,7 +7,7 @@ The table below is a timeline for 7s5s implementation on Board Game Arena.
 | Dec 2025 | ? Starter Deck released |
 | Nov 2025 | ? Starter Deck released |
 | Oct 2025 | ? Starter Deck released |
-| Sep 1, 2025 | Alpha version released with Eisen and Montaigne Starter Decks | 
+| Sep 2025 | Alpha version released with Eisen and Montaigne Starter Decks | 
 | Aug 12, 2025 | Eisen Starter Deck implemented |
 | Aug 1, 2025 | Montaigne Starter Deck implemented |
 | Jun 14, 2025 | Core Set City Deck implemented |
