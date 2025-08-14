@@ -3,7 +3,7 @@ The table below is a timeline for 7s5s implementation on Board Game Arena.
 | -- | -- |
 | Jul 2026 | Fate and Fortune set released |
 | Mar 2026 | Tooth and Claw set released |
-| Jan 2026 | Remaining Core Set cards implemented. Playable custom deck lists. |
+| Jan 2026 | Remaining Core Set cards implemented. Playable custom deck lists (1). |
 | Dec 2025 | ? Starter Deck released |
 | Nov 2025 | ? Starter Deck released |
 | Oct 2025 | ? Starter Deck released |
@@ -13,3 +13,5 @@ The table below is a timeline for 7s5s implementation on Board Game Arena.
 | Jun 14, 2025 | Core Set City Deck implemented |
 | Feb 28, 2025 | Core game framework and rules implemented |
 | Oct 19, 2024 | Development started |
+
+1. Dependent on deck export availability from SailsDB.
