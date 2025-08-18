@@ -9,6 +9,7 @@ To implement a Character card:
 1. Add any necessary Reaction classes.
 1. Add any necessary Technique classes.
 1. Add any necessary Maneuver classes.
+1. Make sure any zombie state transitions exist for all states that require a user input.  See ZombieTrait.php.
 
 Below is the Character card _Maya de la Rioja_ and her basic class definition - the code for her Action and Technique still need to be added.
 
