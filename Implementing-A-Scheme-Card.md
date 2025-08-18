@@ -7,6 +7,7 @@ To implement a scheme card:
 1. Add any passive or forced reaction code.
 1. Add any necessary Action classes.
 1. Add any necessary Reaction classes.
+1. Make sure any zombie state transitions exist for all states that require a user input.  See ZombieTrait.php.
 
 Below is the Scheme _Armed and Marshaled_ and its starting class definition - the code for the effects and Action still need to be added.
 
