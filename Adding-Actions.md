@@ -1,15 +1,21 @@
-Actions are handled as separate classes attached to Characters.  To implement an Action, first choose what type of action you are going to create.  This affects what Action class you are going to be inheriting from.  The inherited classes included useful and essential functionality:
+Actions are handled as separate classes attached to Cards.  To implement an Action, first choose what type of action you are going to create.  This affects what Action class you are going to be inheriting from.  The inherited classes included useful and essential functionality.
+
+### Types of Action Classes
 
 | Inherited Class | Reasoning |
 | -- | -- |
 | AttachmentAction | Use for Actions on Attachments. |
+| CardAction | Use for general Actions. |
 | CharacterAction | Use for Actions on Characters who are self-performing. |
 | EventCityAction | Use for Actions attached to City Event Cards. |
 | RiskAction | Use for Actions attached to Risk cards that are played from hand. |
+| RiskCityAction | Use for Actions attached to Risk cards that are played from hand, but require a Performer in the City. |
+| SchemeAction | Use for Actions attached to Scheme cards. |
+| SchemeCityAction | Use for Actions attached to Scheme cards but require a Performer in the City. |
 
-## Create Class File
+### Create Class File
 
-Create a file called `Action_XXXXX.php`, where X is the card number.  Place this file in the `modules\php\cards\actions\` folder.  Create a skeleton class like the one described below.
+Create a file called `Action_XXXXX.php`, where X is the card number.  Place this file in the correct [Action folder](https://github.com/bugladen/bga7s5s/wiki/Folder-Structure#action-class-locations).  Create a skeleton class like the one described below.
 
 ```
 class Action_01180 extends CharacterAction
