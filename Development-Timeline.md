@@ -7,6 +7,8 @@ Upcoming events for the implementation on Board Game Arena.
 | Apr 2026 | Tooth and Claw set released |
 | Aug 2026 | Fate and Fortune set released |
 
+(1) Dependent on deck export availability from SailsDB.
+
 Past timeline events.
 
 | Date | Event |
@@ -18,5 +20,3 @@ Past timeline events.
 | Jun 14, 2025 | Core Set City Deck implemented |
 | Feb 28, 2025 | Core game framework and rules implemented |
 | Oct 19, 2024 | Development started |
-
-1. Dependent on deck export availability from SailsDB.
