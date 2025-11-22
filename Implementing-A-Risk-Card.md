@@ -11,6 +11,7 @@ To implement a Risk card:
 1. Add any necessary Technique classes.
 1. Add any necessary Maneuver classes.
 1. Make sure any zombie state transitions exist for all states that require a user input.  See ZombieTrait.php.
+1. If the Risk will contain an Action that specifically says "target" then you must implement the IAmARiskThatTargetsCharacters interface.
 
 Below is the Risk card _Not Today_ and its basic class definition - the code for the effects still need to be added.
 
