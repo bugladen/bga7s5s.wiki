@@ -53,4 +53,6 @@ public function isAvailableToPlayer(int $playerId, Theah $theah): bool
 }
 ```
 
+You must implement the ISorcererAbility interface if the Action has the Keyword "Sorcerer" as part of its declaration on the card.
+
 You must publish an ActionResolved event at the logical end of your action.  Several characters (like Soline el Gato) react off of Actions.
