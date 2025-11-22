@@ -52,3 +52,5 @@ public function isAvailableToPlayer(int $playerId, Theah $theah): bool
    return $theah->cardInCity($kaj);
 }
 ```
+
+You must publish an ActionResolved event at the logical end of your action.  Several characters (like Soline el Gato) react off of Actions.
