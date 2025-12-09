@@ -1,11 +1,9 @@
 Upcoming events for the implementation on Board Game Arena.
 | Date | Event |
 | -- | -- |
-| Dec 2025 | Remaining Core Set cards implemented. Playable custom deck lists (1). |
+| Dec 2025 | Remaining Core Set cards implemented. Playable custom deck lists. |
 | Apr 2026 | Tooth and Claw set released |
 | Aug 2026 | Fate and Fortune set released |
-
-(1) Dependent on deck export availability from SailsDB.
 
 Past timeline events.
 
