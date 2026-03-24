@@ -3,6 +3,7 @@ Upcoming events for the implementation on Board Game Arena.
 | -- | -- |
 | Apr 2026 | Tooth and Claw set released |
 | Aug 2026 | Fate and Fortune set released |
+| Dec 2026 | Blood and Salt set released |
 
 Past timeline events.
 
