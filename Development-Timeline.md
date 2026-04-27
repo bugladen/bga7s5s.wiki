@@ -1,15 +1,16 @@
-Upcoming events for the implementation on Board Game Arena.
+### Upcoming events for the implementation on Board Game Arena.
 | Date | Event |
 | -- | -- |
-| Apr 2026 | Tooth and Claw set released |
 | Aug 2026 | Fate and Fortune set released |
 | Dec 2026 | Blood and Salt set released |
 
-Past timeline events.
+### Past events
 
 | Date | Event |
 | -- | -- |
-| Jan 3, 2026 | Remaining Core Set cards implemented. Custom deck lists accepted. |
+| Apr 23, 2026 | Tooth and Claw set released |
+| Apr 21, 2026 | Game Released to Open Beta |
+| Jan 3, 2026 | Remaining Core Set cards implemented. Custom deck lists accepted |
 | Nov 26, 2025 | Usurra Starter Deck released |
 | Oct 27, 2025 | Castille Starter Deck released |
 | Sep 27, 2025 | Vodacce Starter Deck released |
