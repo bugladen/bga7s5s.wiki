@@ -1,6 +1,6 @@
 # 11 — Example Characters to copy
 
-← [[Character Guide Finish Checklist|10 — Checklist]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Glossary And Helpers|12 — Glossary]]
+← [[10 — Checklist|Character Guide Finish Checklist]] · [[Index|Implementing a Character Card]] · Next: [[12 — Glossary|Character Guide Glossary And Helpers]]
 
 **Always mirror.** Find the closest printed text below and open those files before writing yours.
 
@@ -105,4 +105,4 @@ Paths are under `modules/php/cards/` unless noted.
 
 ## Next
 
-Definitions and helper cheatsheet → [[Character Guide Glossary And Helpers|12]]
+Definitions and helper cheatsheet → [[12|Character Guide Glossary And Helpers]]

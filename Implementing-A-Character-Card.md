@@ -23,19 +23,19 @@ Not every Character needs every piece. A passive-only Character may be just the 
 
 ## How to use this guide
 
-1. [[Character Guide What Is A Character|01 — What is a Character?]] — concepts and where files live
-2. [[Character Guide The Card Class|02 — The card class]] — fill in `_NNNNN.php`
-3. [[Character Guide Classify The Printed Text|03 — Classify the printed text]] — decide which pattern each clause uses
+1. [[01 — What is a Character?|Character Guide What Is A Character]] — concepts and where files live
+2. [[02 — The card class|Character Guide The Card Class]] — fill in `_NNNNN.php`
+3. [[03 — Classify the printed text|Character Guide Classify The Printed Text]] — decide which pattern each clause uses
 4. Then implement only the patterns your card needs:
-   - [[Character Guide Passives|04 — Passives]]
-   - [[Character Guide Actions|05 — Actions]]
-   - [[Character Guide Reactions|06 — Reactions]]
-   - [[Character Guide Techniques And Maneuvers|07 — Techniques and Maneuvers]]
-   - [[Character Guide Challenge Actions|08 — Challenge Actions]]
-5. [[Character Guide Wiring States And JavaScript|09 — Wiring states and JavaScript]] — when you added custom states
-6. [[Character Guide Finish Checklist|10 — Finish checklist]] — before you call it done
-7. [[Character Guide Example Characters To Copy|11 — Example Characters to copy]] — real cards to mirror
-8. [[Character Guide Glossary And Helpers|12 — Glossary and helpers]] — jargon and useful Theah methods
+   - [[04 — Passives|Character Guide Passives]]
+   - [[05 — Actions|Character Guide Actions]]
+   - [[06 — Reactions|Character Guide Reactions]]
+   - [[07 — Techniques and Maneuvers|Character Guide Techniques And Maneuvers]]
+   - [[08 — Challenge Actions|Character Guide Challenge Actions]]
+5. [[09 — Wiring states and JavaScript|Character Guide Wiring States And JavaScript]] — when you added custom states
+6. [[10 — Finish checklist|Character Guide Finish Checklist]] — before you call it done
+7. [[11 — Example Characters to copy|Character Guide Example Characters To Copy]] — real cards to mirror
+8. [[12 — Glossary and helpers|Character Guide Glossary And Helpers]] — jargon and useful Theah methods
 
 ## Golden rules
 
@@ -68,5 +68,5 @@ For dual City Actions and state/JS wiring, also open **Damya Kahina** (`_03038`)
 
 ## Related guides
 
-- [[Implementing a Leader Card|Creating a Leader]] — same ability patterns; Leaders add `CrewCap`, `Panache`, and the `Leader` trait.
+- [[Creating a Leader|Implementing a Leader Card]] — same ability patterns; Leaders add `CrewCap`, `Panache`, and the `Leader` trait.
 - City-deck characters (`extends CityCharacter`) are a different skill — do not use this guide for those.

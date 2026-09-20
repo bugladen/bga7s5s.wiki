@@ -1,6 +1,6 @@
 # 12 — Glossary and helpers
 
-← [[Character Guide Example Characters To Copy|11 — Examples]] · [[Implementing a Character Card|Index]]
+← [[11 — Examples|Character Guide Example Characters To Copy]] · [[Index|Implementing a Character Card]]
 
 ## Glossary
 
@@ -125,9 +125,9 @@ Full table: project `CLAUDE.md` and `.githooks/pre-commit`.
 
 ## Related guides
 
-- [[Implementing a Leader Card|Creating a Leader]] — same patterns; different card skeleton
+- [[Creating a Leader|Implementing a Leader Card]] — same patterns; different card skeleton
 - Agent skill (deeper / denser): `.claude/skills/create-character/` — use when you need an edge-case recipe the wiki does not cover yet
 
 ## Back to the start
 
-Return to the [[Implementing a Character Card|index]] when you begin a new Character.
+Return to the [[index|Implementing a Character Card]] when you begin a new Character.

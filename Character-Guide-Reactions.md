@@ -1,6 +1,6 @@
 # 06 — Reactions (Pattern D)
 
-← [[Character Guide Actions|05 — Actions]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Techniques And Maneuvers|07 — Techniques]]
+← [[05 — Actions|Character Guide Actions]] · [[Index|Implementing a Character Card]] · Next: [[07 — Techniques|Character Guide Techniques And Maneuvers]]
 
 A **Reaction** (or **City Reaction**) waits for a trigger event, then prompts the controlling player with buttons (Pass, pick a target, etc.).
 
@@ -136,4 +136,4 @@ Reference: Ise `Reaction_03016a`.
 
 ## Next
 
-Duel abilities → [[Character Guide Techniques And Maneuvers|07]] · Finish → [[Character Guide Finish Checklist|10]]
+Duel abilities → [[07|Character Guide Techniques And Maneuvers]] · Finish → [[10|Character Guide Finish Checklist]]

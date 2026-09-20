@@ -1,6 +1,6 @@
 # 04 — Passives (Pattern A)
 
-← [[Leader Guide Classify The Printed Text|03 — Classify]] · [[Implementing a Leader Card|Index]] · Next: [[Leader Guide Actions|05 — Actions]]
+← [[03 — Classify|Leader Guide Classify The Printed Text]] · [[Index|Implementing a Leader Card]] · Next: [[05 — Actions|Leader Guide Actions]]
 
 A **passive** has no player choice. When something happens in the game, your Leader's code reacts automatically.
 
@@ -121,11 +121,11 @@ Hooking only one silently misses the other path. Reference: Joern `_03015`.
 
 | Situation | Use instead |
 |---|---|
-| Player chooses yes/no or a target after a trigger | [[Leader Guide Reactions|Reaction]] |
-| Player activates from the High Drama menu | [[Leader Guide Actions|Action]] |
-| Optional duel ability the player picks | [[Leader Guide Techniques And Maneuvers|Technique]] |
+| Player chooses yes/no or a target after a trigger | [Reaction](Leader-Guide-Reactions) |
+| Player activates from the High Drama menu | [Action](Leader-Guide-Actions) |
+| Optional duel ability the player picks | [Technique](Leader-Guide-Techniques-And-Maneuvers) |
 
 ## Next
 
-If your Leader has an Action → [[Leader Guide Actions|05 — Actions]]  
-If only a Reaction → [[Leader Guide Reactions|06 — Reactions]]
+If your Leader has an Action → [[05 — Actions|Leader Guide Actions]]  
+If only a Reaction → [[06 — Reactions|Leader Guide Reactions]]

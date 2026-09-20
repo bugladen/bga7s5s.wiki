@@ -1,6 +1,6 @@
 # 01 — What is a Leader?
 
-← [[Implementing a Leader Card|Index]] · Next: [[Leader Guide The Card Class|02 — The card class]]
+← [[Index|Implementing a Leader Card]] · Next: [[02 — The card class|Leader Guide The Card Class]]
 
 ## Leader vs Character vs CityCharacter
 
@@ -76,4 +76,4 @@ Because of that: **always call `parent::handleEvent($event)` first** in any Lead
 
 ## Next
 
-Fill in the card class skeleton → [[Leader Guide The Card Class|02 — The card class]]
+Fill in the card class skeleton → [[02 — The card class|Leader Guide The Card Class]]

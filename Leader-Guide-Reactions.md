@@ -1,6 +1,6 @@
 # 06 — Reactions (Pattern D)
 
-← [[Leader Guide Actions|05 — Actions]] · [[Implementing a Leader Card|Index]] · Next: [[Leader Guide Techniques And Maneuvers|07 — Techniques]]
+← [[05 — Actions|Leader Guide Actions]] · [[Index|Implementing a Leader Card]] · Next: [[07 — Techniques|Leader Guide Techniques And Maneuvers]]
 
 A **Reaction** (or **City Reaction**) waits for a trigger event, then prompts the controlling player with buttons (Pass, pick a target, etc.).
 
@@ -116,4 +116,4 @@ Some Reactions cancel an automatic event (for example Dusk move-Home) and ask th
 
 ## Next
 
-Duel abilities → [[Leader Guide Techniques And Maneuvers|07]] · Finish → [[Leader Guide Finish Checklist|10]]
+Duel abilities → [[07|Leader Guide Techniques And Maneuvers]] · Finish → [[10|Leader Guide Finish Checklist]]

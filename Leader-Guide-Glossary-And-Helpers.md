@@ -1,6 +1,6 @@
 # 12 — Glossary and helpers
 
-← [[Leader Guide Example Leaders To Copy|11 — Examples]] · [[Implementing a Leader Card|Index]]
+← [[11 — Examples|Leader Guide Example Leaders To Copy]] · [[Index|Implementing a Leader Card]]
 
 ## Glossary
 
@@ -118,4 +118,4 @@ Full table: project `CLAUDE.md` and `.githooks/pre-commit`.
 
 ## Back to the start
 
-Return to the [[Implementing a Leader Card|index]] when you begin a new Leader.
+Return to the [[index|Implementing a Leader Card]] when you begin a new Leader.

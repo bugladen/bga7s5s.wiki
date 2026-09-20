@@ -1,13 +1,13 @@
 # 05 — Actions (Pattern C)
 
-← [[Character Guide Passives|04 — Passives]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Reactions|06 — Reactions]]
+← [[04 — Passives|Character Guide Passives]] · [[Index|Implementing a Character Card]] · Next: [[06 — Reactions|Character Guide Reactions]]
 
 An **Action** (or **City Action**) is something the player chooses from the High Drama menu while they control the Character.
 
 File: `modules/php/cards/<expansion>/actions/Action_NNNNN.php`  
 Extends: `CharacterAction`
 
-If the Action **issues a challenge**, also read [[Character Guide Challenge Actions|08 — Challenges]].
+If the Action **issues a challenge**, also read [[08 — Challenges|Character Guide Challenge Actions]].
 
 ## Wire it on the card class
 
@@ -102,7 +102,7 @@ These run **centrally** when the action is confirmed:
 
 Calling them yourself duplicates work.
 
-**Do** call `EventFactory::createActionResolvedEvent(...)` once when the Action finishes (unless you handed off to the challenge machine — see [[Character Guide Challenge Actions|08]]).
+**Do** call `EventFactory::createActionResolvedEvent(...)` once when the Action finishes (unless you handed off to the challenge machine — see [[08|Character Guide Challenge Actions]]).
 
 ## Action id is a string
 
@@ -119,7 +119,7 @@ Calling them yourself duplicates work.
 | UI need | Custom state? |
 |---|---|
 | One-click effect with no picks | Sometimes none — rare for CharacterActions |
-| Pick a character / location / hand card | Yes — see [[Character Guide Wiring States And JavaScript|09 — Wiring]] |
+| Pick a character / location / hand card | Yes — see [09 — Wiring](Character-Guide-Wiring-States-And-JavaScript) |
 | Two picks in sequence (source then target) | Yes — step 1 and step 2 states |
 
 ## `IAbilityThatTargetsCharacters`
@@ -165,4 +165,4 @@ Skip `FakeAttachment`. Capture `WealthCost` **before** destroy if you need it fo
 
 ## Next
 
-Reactions → [[Character Guide Reactions|06]] · Wiring for your states → [[Character Guide Wiring States And JavaScript|09]]
+Reactions → [[06|Character Guide Reactions]] · Wiring for your states → [[09|Character Guide Wiring States And JavaScript]]

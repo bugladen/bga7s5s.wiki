@@ -1,6 +1,6 @@
 # 08 — Challenge Actions (Pattern F)
 
-← [[Character Guide Techniques And Maneuvers|07 — Techniques]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Wiring States And JavaScript|09 — Wiring]]
+← [[07 — Techniques|Character Guide Techniques And Maneuvers]] · [[Index|Implementing a Character Card]] · Next: [[09 — Wiring|Character Guide Wiring States And JavaScript]]
 
 Some Actions say **Issue a Combat / Finesse / Influence challenge**. You do **not** reimplement dueling. You set a few globals, then hand control to the existing challenge state machine.
 
@@ -88,4 +88,4 @@ Some Characters say they (or their challenges) cannot be refused when a relative
 
 ## Next
 
-Wire pickers and challenge UI → [[Character Guide Wiring States And JavaScript|09]]
+Wire pickers and challenge UI → [[09|Character Guide Wiring States And JavaScript]]

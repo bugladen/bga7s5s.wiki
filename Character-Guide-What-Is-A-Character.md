@@ -1,6 +1,6 @@
 # 01 — What is a Character?
 
-← [[Implementing a Character Card|Index]] · Next: [[Character Guide The Card Class|02 — The card class]]
+← [[Index|Implementing a Character Card]] · Next: [[02 — The card class|Character Guide The Card Class]]
 
 ## Character vs Leader vs CityCharacter
 
@@ -14,7 +14,7 @@ The game has three "people in play" base types. Pick the right one from the stub
 
 **If your stub says `extends CityCharacter`, stop.** That is a different guide.
 
-**If your stub says `extends Leader`, use the [[Implementing a Leader Card|Leader guide]]** instead. Ability code (Actions / Reactions / Techniques) is the same family — only the card-class skeleton differs.
+**If your stub says `extends Leader`, use the [[Leader guide|Implementing a Leader Card]]** instead. Ability code (Actions / Reactions / Techniques) is the same family — only the card-class skeleton differs.
 
 **If your stub says `extends Character`, you are in the right place.**
 
@@ -75,7 +75,7 @@ Unlike Leaders (placed at setup), Characters are:
 2. **Recruited** during High Drama by paying Wealth (Parley / recruit flow).
 3. Placed at a city location or Home depending on the recruit path.
 
-That is why muster text often must listen to **both** `EventCharacterMustered` **and** `EventApproachCharacterPlayed` — see [[Character Guide Passives|04 — Passives]].
+That is why muster text often must listen to **both** `EventCharacterMustered` **and** `EventApproachCharacterPlayed` — see [[04 — Passives|Character Guide Passives]].
 
 ## Base Character behavior (do not reimplement)
 
@@ -89,4 +89,4 @@ Because of that: **always call `parent::handleEvent($event)` first** in any Char
 
 ## Next
 
-Fill in the card class skeleton → [[Character Guide The Card Class|02 — The card class]]
+Fill in the card class skeleton → [[02 — The card class|Character Guide The Card Class]]

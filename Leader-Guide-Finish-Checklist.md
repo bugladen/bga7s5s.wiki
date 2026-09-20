@@ -1,6 +1,6 @@
 # 10 — Finish checklist
 
-← [[Leader Guide Wiring States And JavaScript|09 — Wiring]] · [[Implementing a Leader Card|Index]] · Next: [[Leader Guide Example Leaders To Copy|11 — Examples]]
+← [[09 — Wiring|Leader Guide Wiring States And JavaScript]] · [[Index|Implementing a Leader Card]] · Next: [[11 — Examples|Leader Guide Example Leaders To Copy]]
 
 Use this before you call a Leader "done." Check only the rows that apply to what you built.
 
@@ -76,4 +76,4 @@ Use this before you call a Leader "done." Check only the rows that apply to what
 
 ## Next
 
-Pick a mirror card → [[Leader Guide Example Leaders To Copy|11 — Examples]]
+Pick a mirror card → [[11 — Examples|Leader Guide Example Leaders To Copy]]

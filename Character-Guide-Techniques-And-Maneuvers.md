@@ -1,6 +1,6 @@
 # 07 — Techniques and Maneuvers (Pattern E)
 
-← [[Character Guide Reactions|06 — Reactions]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Challenge Actions|08 — Challenges]]
+← [[06 — Reactions|Character Guide Reactions]] · [[Index|Implementing a Character Card]] · Next: [[08 — Challenges|Character Guide Challenge Actions]]
 
 **Techniques** and **Maneuvers** are abilities used during duels (and sometimes during challenge setup).
 
@@ -65,7 +65,7 @@ Examples: choose a city location, destroy an attachment, look at top cards and s
 
 1. On `EventResolveTechnique`, queue `EventFactory::createTechniqueTransitionEvent(...)` (prefer this over older `createTransitionEvent` + priority hacks).
 2. Add a duel state under `DUEL_CHOOSE_TECHNIQUE_EVENTS`.
-3. Wire JS — see [[Character Guide Wiring States And JavaScript|09 — Wiring]].
+3. Wire JS — see [[09 — Wiring|Character Guide Wiring States And JavaScript]].
 
 References:
 
@@ -87,4 +87,4 @@ Combat-card trait → Lethal on the **card class** (not a Technique) is Pattern 
 
 ## Next
 
-Challenge Actions → [[Character Guide Challenge Actions|08]] · Wiring → [[Character Guide Wiring States And JavaScript|09]]
+Challenge Actions → [[08|Character Guide Challenge Actions]] · Wiring → [[09|Character Guide Wiring States And JavaScript]]

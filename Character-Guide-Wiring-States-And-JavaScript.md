@@ -1,6 +1,6 @@
 # 09 — Wiring states and JavaScript
 
-← [[Character Guide Challenge Actions|08 — Challenges]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Finish Checklist|10 — Checklist]]
+← [[08 — Challenges|Character Guide Challenge Actions]] · [[Index|Implementing a Character Card]] · Next: [[10 — Checklist|Character Guide Finish Checklist]]
 
 You need this page when an Action or Technique asks the player to **pick something** (character, location, hand card, attachment). Pure button Reactions usually skip this entirely — Ise's Reactions need no wiring.
 
@@ -24,7 +24,7 @@ For each new interactive step you typically add:
 
 Only add `"NNNNN_2"` there if something actually queues `createTransitionEvent(..., "NNNNN_2", ...)`. Some multi-step flows move step 1 → step 2 only via the state's own `nextState("...")` map.
 
-Challenge Actions are the common case that **do** need both `"NNNNN"` and `"NNNNN_2"` — see [[Character Guide Challenge Actions|08]].
+Challenge Actions are the common case that **do** need both `"NNNNN"` and `"NNNNN_2"` — see [[08|Character Guide Challenge Actions]].
 
 ## The three frontend pieces
 
@@ -94,7 +94,7 @@ When in doubt, `console.log` the args object of a working sibling state and matc
 
 ## Pre-commit reminders related to wiring
 
-See [[Character Guide Finish Checklist|10 — Checklist]] for the full list. The ones that bite during wiring:
+See [[10 — Checklist|Character Guide Finish Checklist]] for the full list. The ones that bite during wiring:
 
 - CharacterAction must still end with `createActionResolvedEvent` (except challenge hand-off)
 - Reaction classes need literal `$this->setUsed(` and `$this->isAvailable(`
@@ -102,4 +102,4 @@ See [[Character Guide Finish Checklist|10 — Checklist]] for the full list. The
 
 ## Next
 
-Walk the finish list → [[Character Guide Finish Checklist|10]]
+Walk the finish list → [[10|Character Guide Finish Checklist]]

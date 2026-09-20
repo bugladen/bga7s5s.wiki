@@ -1,6 +1,6 @@
 # 10 — Finish checklist
 
-← [[Character Guide Wiring States And JavaScript|09 — Wiring]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Example Characters To Copy|11 — Examples]]
+← [[09 — Wiring|Character Guide Wiring States And JavaScript]] · [[Index|Implementing a Character Card]] · Next: [[11 — Examples|Character Guide Example Characters To Copy]]
 
 Use this before you call a Character "done." Check only the rows that apply to what you built.
 
@@ -77,4 +77,4 @@ Use this before you call a Character "done." Check only the rows that apply to w
 
 ## Next
 
-Pick a mirror card → [[Character Guide Example Characters To Copy|11 — Examples]]
+Pick a mirror card → [[11 — Examples|Character Guide Example Characters To Copy]]

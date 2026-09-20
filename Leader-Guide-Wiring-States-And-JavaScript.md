@@ -1,6 +1,6 @@
 # 09 — Wiring states and JavaScript
 
-← [[Leader Guide Challenge Actions|08 — Challenges]] · [[Implementing a Leader Card|Index]] · Next: [[Leader Guide Finish Checklist|10 — Checklist]]
+← [[08 — Challenges|Leader Guide Challenge Actions]] · [[Index|Implementing a Leader Card]] · Next: [[10 — Checklist|Leader Guide Finish Checklist]]
 
 You need this page when an Action or Technique asks the player to **pick something** (character, location, hand card, attachment). Pure button Reactions usually skip this entirely.
 
@@ -24,7 +24,7 @@ For each new interactive step you typically add:
 
 Only add `"NNNNN_2"` there if something actually queues `createTransitionEvent(..., "NNNNN_2", ...)`. Some multi-step flows move step 1 → step 2 only via the state's own `nextState("...")` map.
 
-Challenge Actions are the common case that **do** need both `"NNNNN"` and `"NNNNN_2"` — see [[Leader Guide Challenge Actions|08]].
+Challenge Actions are the common case that **do** need both `"NNNNN"` and `"NNNNN_2"` — see [[08|Leader Guide Challenge Actions]].
 
 ## The three frontend pieces
 
@@ -88,7 +88,7 @@ When in doubt, `console.log` the args object of a working sibling state and matc
 
 ## Pre-commit reminders related to wiring
 
-See [[Leader Guide Finish Checklist|10 — Checklist]] for the full list. The ones that bite during wiring:
+See [[10 — Checklist|Leader Guide Finish Checklist]] for the full list. The ones that bite during wiring:
 
 - CharacterAction must still end with `createActionResolvedEvent` (except challenge hand-off)
 - Reaction classes need literal `$this->setUsed(` and `$this->isAvailable(`
@@ -96,4 +96,4 @@ See [[Leader Guide Finish Checklist|10 — Checklist]] for the full list. The on
 
 ## Next
 
-Walk the finish list → [[Leader Guide Finish Checklist|10]]
+Walk the finish list → [[10|Leader Guide Finish Checklist]]

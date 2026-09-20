@@ -1,6 +1,6 @@
 # 04 — Passives (Pattern A)
 
-← [[Character Guide Classify The Printed Text|03 — Classify]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Actions|05 — Actions]]
+← [[03 — Classify|Character Guide Classify The Printed Text]] · [[Index|Implementing a Character Card]] · Next: [[05 — Actions|Character Guide Actions]]
 
 A **passive** has no player choice. When something happens in the game, your Character's code reacts automatically.
 
@@ -129,11 +129,11 @@ Also: **never** count opposing characters at `LOCATION_PLAYER_HOME` with `getOpp
 
 | Situation | Use instead |
 |---|---|
-| Player chooses yes/no or a target after a trigger | [[Character Guide Reactions|Reaction]] |
-| Player activates from the High Drama menu | [[Character Guide Actions|Action]] |
-| Optional duel ability the player picks | [[Character Guide Techniques And Maneuvers|Technique]] |
+| Player chooses yes/no or a target after a trigger | [Reaction](Character-Guide-Reactions) |
+| Player activates from the High Drama menu | [Action](Character-Guide-Actions) |
+| Optional duel ability the player picks | [Technique](Character-Guide-Techniques-And-Maneuvers) |
 
 ## Next
 
-If your Character has an Action → [[Character Guide Actions|05 — Actions]]  
-If only a Reaction → [[Character Guide Reactions|06 — Reactions]]
+If your Character has an Action → [[05 — Actions|Character Guide Actions]]  
+If only a Reaction → [[06 — Reactions|Character Guide Reactions]]

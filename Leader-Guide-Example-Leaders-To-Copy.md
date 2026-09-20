@@ -1,6 +1,6 @@
 # 11 — Example Leaders to copy
 
-← [[Leader Guide Finish Checklist|10 — Checklist]] · [[Implementing a Leader Card|Index]] · Next: [[Leader Guide Glossary And Helpers|12 — Glossary]]
+← [[10 — Checklist|Leader Guide Finish Checklist]] · [[Index|Implementing a Leader Card]] · Next: [[12 — Glossary|Leader Guide Glossary And Helpers]]
 
 **Always mirror.** Find the closest printed text below and open those files before writing yours.
 
@@ -94,4 +94,4 @@ Paths are under `modules/php/cards/` unless noted.
 
 ## Next
 
-Definitions and helper cheatsheet → [[Leader Guide Glossary And Helpers|12]]
+Definitions and helper cheatsheet → [[12|Leader Guide Glossary And Helpers]]

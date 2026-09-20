@@ -1,6 +1,6 @@
 # 02 — The card class
 
-← [[Character Guide What Is A Character|01 — What is a Character?]] · [[Implementing a Character Card|Index]] · Next: [[Character Guide Classify The Printed Text|03 — Classify the printed text]]
+← [[01 — What is a Character?|Character Guide What Is A Character]] · [[Index|Implementing a Character Card]] · Next: [[03 — Classify the printed text|Character Guide Classify The Printed Text]]
 
 The card class is the Character's identity: name, stats, traits, printed Text, and which ability objects it owns.
 
@@ -116,7 +116,7 @@ public function handleEvent(Event $event)
 }
 ```
 
-Details → [[Character Guide Passives|04 — Passives]].
+Details → [[04 — Passives|Character Guide Passives]].
 
 ## Common mistakes
 
@@ -130,4 +130,4 @@ Details → [[Character Guide Passives|04 — Passives]].
 
 ## Next
 
-Read the printed Text and classify each clause → [[Character Guide Classify The Printed Text|03 — Classify the printed text]]
+Read the printed Text and classify each clause → [[03 — Classify the printed text|Character Guide Classify The Printed Text]]

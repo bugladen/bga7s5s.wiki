@@ -1,6 +1,6 @@
 # 02 — The card class
 
-← [[Leader Guide What Is A Leader|01 — What is a Leader?]] · [[Implementing a Leader Card|Index]] · Next: [[Leader Guide Classify The Printed Text|03 — Classify the printed text]]
+← [[01 — What is a Leader?|Leader Guide What Is A Leader]] · [[Index|Implementing a Leader Card]] · Next: [[03 — Classify the printed text|Leader Guide Classify The Printed Text]]
 
 The card class is the Leader's identity: name, stats, traits, printed Text, and which ability objects it owns.
 
@@ -109,7 +109,7 @@ public function handleEvent(Event $event)
 }
 ```
 
-Details → [[Leader Guide Passives|04 — Passives]].
+Details → [[04 — Passives|Leader Guide Passives]].
 
 ## Common mistakes
 
@@ -121,4 +121,4 @@ Details → [[Leader Guide Passives|04 — Passives]].
 
 ## Next
 
-Read the printed Text and classify each clause → [[Leader Guide Classify The Printed Text|03 — Classify the printed text]]
+Read the printed Text and classify each clause → [[03 — Classify the printed text|Leader Guide Classify The Printed Text]]

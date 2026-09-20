@@ -23,19 +23,19 @@ Not every Leader needs every piece. A passive-only Leader may be just the card c
 
 ## How to use this guide
 
-1. [[Leader Guide What Is A Leader|01 — What is a Leader?]] — concepts and where files live
-2. [[Leader Guide The Card Class|02 — The card class]] — fill in `_NNNNN.php`
-3. [[Leader Guide Classify The Printed Text|03 — Classify the printed text]] — decide which pattern each clause uses
+1. [[01 — What is a Leader?|Leader Guide What Is A Leader]] — concepts and where files live
+2. [[02 — The card class|Leader Guide The Card Class]] — fill in `_NNNNN.php`
+3. [[03 — Classify the printed text|Leader Guide Classify The Printed Text]] — decide which pattern each clause uses
 4. Then implement only the patterns your card needs:
-   - [[Leader Guide Passives|04 — Passives]]
-   - [[Leader Guide Actions|05 — Actions]]
-   - [[Leader Guide Reactions|06 — Reactions]]
-   - [[Leader Guide Techniques And Maneuvers|07 — Techniques and Maneuvers]]
-   - [[Leader Guide Challenge Actions|08 — Challenge Actions]]
-5. [[Leader Guide Wiring States And JavaScript|09 — Wiring states and JavaScript]] — when you added custom states
-6. [[Leader Guide Finish Checklist|10 — Finish checklist]] — before you call it done
-7. [[Leader Guide Example Leaders To Copy|11 — Example Leaders to copy]] — real cards to mirror
-8. [[Leader Guide Glossary And Helpers|12 — Glossary and helpers]] — jargon and useful Theah methods
+   - [[04 — Passives|Leader Guide Passives]]
+   - [[05 — Actions|Leader Guide Actions]]
+   - [[06 — Reactions|Leader Guide Reactions]]
+   - [[07 — Techniques and Maneuvers|Leader Guide Techniques And Maneuvers]]
+   - [[08 — Challenge Actions|Leader Guide Challenge Actions]]
+5. [[09 — Wiring states and JavaScript|Leader Guide Wiring States And JavaScript]] — when you added custom states
+6. [[10 — Finish checklist|Leader Guide Finish Checklist]] — before you call it done
+7. [[11 — Example Leaders to copy|Leader Guide Example Leaders To Copy]] — real cards to mirror
+8. [[12 — Glossary and helpers|Leader Guide Glossary And Helpers]] — jargon and useful Theah methods
 
 ## Golden rules
 
@@ -57,5 +57,5 @@ That is one passive + one Reaction + one Action — a complete, realistic Leader
 
 ## Related guides
 
-- [[Implementing a Character Card|Creating a Character]] — same ability patterns; Characters require `initializeFaction` and do not use `CrewCap` / `Panache`.
+- [[Creating a Character|Implementing a Character Card]] — same ability patterns; Characters require `initializeFaction` and do not use `CrewCap` / `Panache`.
 - City-deck characters (`extends CityCharacter`) are a different skill — do not use this guide for those.
