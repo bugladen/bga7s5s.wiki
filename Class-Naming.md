@@ -17,6 +17,7 @@ The follow codes will be used as set numbers for the purpose of class names:
 | Core | 01 |
 | Tooth and Claw | 02 |
 | Faith and Fortune | 03 |
+| Blood and Salt | 04 |
 
 ## Card Numbers
 Card numbers are located at the bottom-left of the card.  Here is the card number of _Makepeace Botwighte_:
