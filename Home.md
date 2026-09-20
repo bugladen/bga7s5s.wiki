@@ -16,7 +16,9 @@ Below are instructions for implementing new cards for the _7th Sea: City of Five
 
 [[Implementing a CityCharacter Card]]
 
-[[Implementing an Attachment Card]]
+[[Implementing a FactionAttachment Card]]
+
+[[Implementing an Attachment Card]] — short stub (City vs Faction split); prefer the FactionAttachment guide above for faction-deck gear
 
 [[Implementing a Risk Card]]
 

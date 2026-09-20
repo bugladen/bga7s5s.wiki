@@ -1,23 +1,19 @@
-To implement an Attachment card:
-1. If not done already, make sure the image for the card is stored at the proper [[location | Folder-Structure]]. Ensure that the image is [[sized correctly | Image-Requirements ]].
-1. Create a new PHP file in the proper [[location | Folder-Structure]].
-1. In the new PHP file, create a class with the [[proper name | Class-Naming]]. 
-1. If the card is a city card, it must extend the CityAttachment class.
-1. If the card is a faction deck card, it must extend the FactionAttachment class.
-1. Using the card as a reference, set the properties of the new class as illustrated below.
-1. Ensure that `parent::__construct()` is called from your constructor.
-1. Add any passive or forced reaction code.
-1. Add any necessary Action classes.
-1. Add any necessary Reaction classes.
-1. Add any necessary Technique classes.
-1. Add any necessary Maneuver classes.
-1. Make sure any zombie state transitions exist for all states that require a user input.  See ZombieTrait.php.
+# Implementing an Attachment Card
 
-Below is the Attachment card _Eager Blade_ and its basic class definition - the code for the effects still need to be added.
+Attachments come in two base classes. Pick the right guide from the stub you were given.
 
-<img src="https://github.com/user-attachments/assets/02a76577-87e2-40df-8c93-34987e1ec0fe" width="500px">
+| Stub says… | Guide |
+|---|---|
+| `extends FactionAttachment` | **[[Creating a FactionAttachment|Implementing a FactionAttachment Card]]** — beginner walkthrough (equip from faction deck / hand) |
+| `extends CityAttachment` | City-attachment skill / this stub's City example below — city-deck gear (full beginner guide not yet published) |
 
-```
+## Quick CityAttachment reminder
+
+City-deck attachments use `CityCardNumber`, live in the city deck, and extend `CityAttachment`. Do **not** use the FactionAttachment guide for those.
+
+Example skeleton (Eager Blade — effects still to be filled):
+
+```php
 <?php
 namespace Bga\Games\SeventhSeaCityOfFiveSails\cards\_7s5s;
 
@@ -29,12 +25,11 @@ class _01195 extends CityAttachment
     {
         parent::__construct();
 
-        $this->Name = 'Eager Blade';
-        $this->Image = "img/cards/7s5s/195.jpg";
-        $this->ExpansionName = "_7s5s";
+        $this->Name = clienttranslate('Eager Blade');
+        $this->Image = '01195.jpg';
+        $this->ExpansionName = '_7s5s';
         $this->ExpansionNumber = 1;
-        $this->CardNumber = 195;
-        
+        $this->CardNumber = 0;
         $this->CityCardNumber = 19;
         $this->WealthCost = 1;
 
@@ -43,13 +38,21 @@ class _01195 extends CityAttachment
         $this->FinesseModifier = 0;
         $this->InfluenceModifier = 0;
 
+        $this->Riposte = 0;
+        $this->Parry = 0;
+        $this->Thrust = 0;
+
         $this->Traits = [
-            'Corruption',
-            'Weapon',
-            'Melee',
-            'Sword',
-            'Unique',
+            clienttranslate('Corruption'),
+            clienttranslate('Weapon'),
+            clienttranslate('Melee'),
+            clienttranslate('Sword'),
+            clienttranslate('Unique'),
         ];
     }
 }
 ```
+
+For **faction-deck** Weapons / Attire / Hats / Talismans, go here:
+
+→ [[Implementing a FactionAttachment Card]]
