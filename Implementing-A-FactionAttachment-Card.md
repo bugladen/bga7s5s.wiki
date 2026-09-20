@@ -22,7 +22,7 @@ Faction Attachments are **not** city-deck attachments and **not** Characters.
 | A weapon / attire that starts in the **city deck** and is equipped from the city | `CityAttachment` → [[CityAttachment guide|Implementing a CityAttachment Card]] |
 | A person with Resolve / Combat who fights | `Character` / `Leader` / `CityCharacter` → their guides |
 | A Planning card with Initiative / Panache | `Scheme` → [[Scheme guide|Implementing a Scheme Card]] |
-| A combat Risk played from hand during a duel | `Risk` → risk skill (different guide) |
+| A combat Risk played from hand during a duel | `Risk` → [[Risk guide|Implementing a Risk Card]] |
 
 **In plain English:** if the printed card is *equipment* that belongs to a faction deck (or Neutral cards that still use faction-deck numbering), equips onto a character for a Wealth cost, and buffs that character or grants them abilities — you are writing a FactionAttachment.
 
