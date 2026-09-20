@@ -18,6 +18,8 @@ Below are instructions for implementing new cards for the _7th Sea: City of Five
 
 [[Implementing a FactionAttachment Card]]
 
+[[Implementing a CityAttachment Card]]
+
 [[Implementing a Risk Card]]
 
 [[Events]]
