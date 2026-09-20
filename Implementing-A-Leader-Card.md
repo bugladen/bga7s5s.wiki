@@ -57,5 +57,5 @@ That is one passive + one Reaction + one Action — a complete, realistic Leader
 
 ## Related guides
 
-- Regular faction Characters use the same ability patterns; only the base class and setup differ.
+- [[Implementing a Character Card|Creating a Character]] — same ability patterns; Characters require `initializeFaction` and do not use `CrewCap` / `Panache`.
 - City-deck characters (`extends CityCharacter`) are a different skill — do not use this guide for those.
