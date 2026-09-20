@@ -1,4 +1,4 @@
-# 09 — Wiring states and JavaScript
+﻿# 09 — Wiring states and JavaScript
 
 ← [[08 — Challenges|Scheme Guide Challenge Actions]] · [[Index|Implementing a Scheme Card]] · Next: [[10 — Checklist|Scheme Guide Finish Checklist]]
 

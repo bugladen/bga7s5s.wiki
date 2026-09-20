@@ -1,4 +1,4 @@
-# 03 — Classify the printed text
+﻿# 03 — Classify the printed text
 
 ← [[02 — The card class|Scheme Guide The Card Class]] · [[Index|Implementing a Scheme Card]] · Next: [[04 — Resolve effects|Scheme Guide Resolve Effects]]
 
@@ -16,18 +16,18 @@ On scheme cards, text is usually split by `<hr>`:
 ### Crash the Party (`_02004`)
 
 1. *Add a Renown to the Bazaar. Add a Renown to the Forum.* → **Resolve (trivial)** ([[04|Scheme Guide Resolve Effects]])
-2. *City Reaction: After an opponent initiates a Pressure…* → **Reaction** ([[07|Scheme Guide Reactions]])
+2. *City Reaction: After an opponent initiates a Pressure…* → **Reaction** ([[06|Scheme Guide Reactions]])
 
 ### No Mercy (`_03005`)
 
 1. *Add Renown…* → **Resolve (auto)** ([[04|Scheme Guide Resolve Effects]])
 2. *Put a Gang/Crime/Villainous card from your discard into your hand.* → **Resolve (discard pick state)** ([[04|Scheme Guide Resolve Effects]] + [[09|Scheme Guide Wiring States And JavaScript]])
-3. *Reaction: After a Red Hand… challenge refused • Claim that location.* → **Reaction** ([[07|Scheme Guide Reactions]])
+3. *Reaction: After a Red Hand… challenge refused • Claim that location.* → **Reaction** ([[06|Scheme Guide Reactions]])
 
 ### Curry Favor (`_03053`)
 
 1. *Add a Renown to two different locations.* → **Resolve (two-location pick)** ([[04|Scheme Guide Resolve Effects]])
-2. *City Action: Spend a Renown • Claim… Each opponent draws.* → **Action (immediate — no HD state)** ([[06|Scheme Guide Actions]])
+2. *City Action: Spend a Renown • Claim… Each opponent draws.* → **Action (immediate — no HD state)** ([[05|Scheme Guide Actions]])
 
 ## Pattern picker
 
@@ -36,13 +36,13 @@ On scheme cards, text is usually split by `<hr>`:
 | "Add a Renown to [Location]" / "Move a Renown…" during resolve | **Resolve** | [04](Scheme-Guide-Resolve-Effects) |
 | "Add a Renown to a city location" / "two different locations" (player picks) | **Resolve + state** | [04](Scheme-Guide-Resolve-Effects) + [09](Scheme-Guide-Wiring-States-And-JavaScript) |
 | "Put a card from your discard into your hand" / "Search your discard" | **Resolve + discard pick** | [04](Scheme-Guide-Resolve-Effects) |
-| "When this scheme is revealed, …" | **When-Revealed** | [05](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| `<b>Forced:</b> At the end of Planning • …` | **Forced (Planning End)** | [05](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| `<b>Forced:</b> At the end of High Drama • …` | **Forced (HD End)** | [05](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| `<b>Forced:</b>` (other event, no menu) | **Forced on scheme `handleEvent`** | [05](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| Equip costs +1 / ongoing modifiers with no choice | **Passive on scheme class** | [05](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| `<b>City Action:</b>` / `<b>Action:</b>` | **Action** | [06](Scheme-Guide-Actions) |
-| `<b>City Reaction:</b>` / `<b>Reaction:</b>` | **Reaction** | [07](Scheme-Guide-Reactions) |
+| "When this scheme is revealed, …" | **When-Revealed** | [07](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| `<b>Forced:</b> At the end of Planning • …` | **Forced (Planning End)** | [07](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| `<b>Forced:</b> At the end of High Drama • …` | **Forced (HD End)** | [07](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| `<b>Forced:</b>` (other event, no menu) | **Forced on scheme `handleEvent`** | [07](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| Equip costs +1 / ongoing modifiers with no choice | **Passive on scheme class** | [07](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| `<b>City Action:</b>` / `<b>Action:</b>` | **Action** | [05](Scheme-Guide-Actions) |
+| `<b>City Reaction:</b>` / `<b>Reaction:</b>` | **Reaction** | [06](Scheme-Guide-Reactions) |
 | Action that **issues a challenge** | **Challenge Action** | [08](Scheme-Guide-Challenge-Actions) |
 | "Then, each opponent does X" during resolve | **Multi-player sequential loop** | [04](Scheme-Guide-Resolve-Effects) |
 

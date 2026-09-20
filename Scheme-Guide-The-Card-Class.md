@@ -1,4 +1,4 @@
-# 02 — The card class
+﻿# 02 — The card class
 
 ← [[01 — What is a Scheme?|Scheme Guide What Is A Scheme]] · [[Index|Implementing a Scheme Card]] · Next: [[03 — Classify the printed text|Scheme Guide Classify The Printed Text]]
 

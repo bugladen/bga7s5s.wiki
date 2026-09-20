@@ -1,6 +1,6 @@
-# 05 — When-Revealed, Forced, and Passives
+﻿# 07 — When Revealed, Forced, and Passives
 
-← [[04 — Resolve effects|Scheme Guide Resolve Effects]] · [[Index|Implementing a Scheme Card]] · Next: [[06 — Actions|Scheme Guide Actions]]
+← [[06 — Reactions|Scheme Guide Reactions]] · [[Index|Implementing a Scheme Card]] · Next: [[08 — Challenge Actions|Scheme Guide Challenge Actions]]
 
 These effects live on the **scheme card class** (`_NNNNN.php`). They are not Actions and usually are not Reactions.
 
@@ -108,4 +108,5 @@ Reference: `_03063` (Smuggling Run). Character parallel: `_01092` (Makepeace).
 
 ## Next
 
-City Actions → [[06 — Actions|Scheme Guide Actions]]
+Challenge Actions → [[08 — Challenge Actions|Scheme Guide Challenge Actions]]  
+Or jump back to [[05 — Actions|Scheme Guide Actions]]

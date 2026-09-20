@@ -1,4 +1,4 @@
-# 11 — Example Schemes to copy
+﻿# 11 — Example Schemes to copy
 
 ← [[10 — Checklist|Scheme Guide Finish Checklist]] · [[Index|Implementing a Scheme Card]] · Next: [[12 — Glossary|Scheme Guide Glossary And Helpers]]
 

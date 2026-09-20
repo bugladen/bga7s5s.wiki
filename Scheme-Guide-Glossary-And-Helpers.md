@@ -1,4 +1,4 @@
-# 12 — Glossary and helpers
+﻿# 12 — Glossary and helpers
 
 ← [[11 — Examples|Scheme Guide Example Schemes To Copy]] · [[Index|Implementing a Scheme Card]]
 

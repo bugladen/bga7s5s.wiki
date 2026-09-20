@@ -1,4 +1,4 @@
-# 10 — Finish checklist
+﻿# 10 — Finish checklist
 
 ← [[09 — Wiring|Scheme Guide Wiring States And JavaScript]] · [[Index|Implementing a Scheme Card]] · Next: [[11 — Examples|Scheme Guide Example Schemes To Copy]]
 

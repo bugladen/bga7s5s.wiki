@@ -1,6 +1,6 @@
-# 04 — Resolve effects
+﻿# 04 — Resolve effects
 
-← [[03 — Classify|Scheme Guide Classify The Printed Text]] · [[Index|Implementing a Scheme Card]] · Next: [[05 — When-Revealed, Forced, and Passives|Scheme Guide When-Revealed Forced And Passives]]
+← [[03 — Classify|Scheme Guide Classify The Printed Text]] · [[Index|Implementing a Scheme Card]] · Next: [[05 — Actions|Scheme Guide Actions]]
 
 Everything **above** the printed `<hr>` is the scheme's Planning resolve. You handle it on the scheme class with `EventResolveScheme`.
 
@@ -82,17 +82,17 @@ You will also need a GameState class + JS — see [[09 — Wiring|Scheme Guide W
 
 After the owner finishes their pick, queue one transition **per opponent** (turn order), skipping self, with `Event::HIGH_PRIORITY`.
 
-Reference: `_01151` (Shifting Tides) — also has a When-Revealed effect; see [[05|Scheme Guide When-Revealed Forced And Passives]].
+Reference: `_01151` (Shifting Tides) — also has a When-Revealed effect; see [[07|Scheme Guide When Revealed Forced And Passives]].
 
 ## What resolve is *not*
 
 | Text | Not resolve — go here instead |
 |---|---|
-| "When this scheme is revealed…" | [05 When-Revealed](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| "Forced: At the end of Planning…" | [05 Forced](Scheme-Guide-When-Revealed-Forced-And-Passives) |
-| City Action during High Drama | [06 Actions](Scheme-Guide-Actions) |
+| "When this scheme is revealed…" | [07 When Revealed](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| "Forced: At the end of Planning…" | [07 Forced](Scheme-Guide-When-Revealed-Forced-And-Passives) |
+| City Action during High Drama | [05 Actions](Scheme-Guide-Actions) |
 
 ## Next
 
-When-Revealed / Forced / passives → [[05 — When-Revealed, Forced, and Passives|Scheme Guide When-Revealed Forced And Passives]]  
-Or jump to [[06 — Actions|Scheme Guide Actions]] / [[07 — Reactions|Scheme Guide Reactions]].
+Actions → [[05 — Actions|Scheme Guide Actions]]  
+Or jump to [[07 — When Revealed, Forced, and Passives|Scheme Guide When Revealed Forced And Passives]] / [[06 — Reactions|Scheme Guide Reactions]].

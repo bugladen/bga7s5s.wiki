@@ -1,6 +1,6 @@
-# 06 — Actions
+﻿# 05 — Actions
 
-← [[05 — When-Revealed, Forced, and Passives|Scheme Guide When-Revealed Forced And Passives]] · [[Index|Implementing a Scheme Card]] · Next: [[07 — Reactions|Scheme Guide Reactions]]
+← [[04 — Resolve effects|Scheme Guide Resolve Effects]] · [[Index|Implementing a Scheme Card]] · Next: [[06 — Reactions|Scheme Guide Reactions]]
 
 An **Action** / **City Action** on a Scheme is chosen from the High Drama menu while the scheme is the player's chosen scheme (at Home).
 
@@ -148,4 +148,4 @@ Do **not** use `Game::CHOSEN_TARGET` for branch state — the challenge framewor
 
 ## Next
 
-Reactions → [[07 — Reactions|Scheme Guide Reactions]]
+Reactions → [[06 — Reactions|Scheme Guide Reactions]]

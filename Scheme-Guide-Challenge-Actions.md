@@ -1,6 +1,6 @@
-# 08 — Challenge Actions
+﻿# 08 — Challenge Actions
 
-← [[07 — Reactions|Scheme Guide Reactions]] · [[Index|Implementing a Scheme Card]] · Next: [[09 — Wiring|Scheme Guide Wiring States And JavaScript]]
+← [[07 — When Revealed, Forced, and Passives|Scheme Guide When Revealed Forced And Passives]] · [[Index|Implementing a Scheme Card]] · Next: [[09 — Wiring|Scheme Guide Wiring States And JavaScript]]
 
 Some Scheme City Actions **issue a challenge**. The Action still lives in `actions/Action_NNNNN.php` and extends `SchemeCityAction`, but you hand control to the challenge framework after picks.
 

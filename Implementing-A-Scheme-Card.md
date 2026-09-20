@@ -1,4 +1,4 @@
-> This page replaces the older short Scheme stub. Work through the linked pages in order.
+﻿> This page replaces the older short Scheme stub. Work through the linked pages in order.
 
 # Creating a Scheme — Beginner Guide
 
@@ -23,14 +23,14 @@ Not every Scheme needs every piece. Crash the Party (`_02004`) is Renown resolve
 
 ## How to use this guide
 
-1. [[01 — What is a Scheme?|Scheme Guide What Is A Scheme]] — concepts, lifecycle, where files live
+1. [[01 — What is a Scheme?|Scheme Guide What Is A Scheme]] — concepts and where files live
 2. [[02 — The card class|Scheme Guide The Card Class]] — fill in `_NNNNN.php`
 3. [[03 — Classify the printed text|Scheme Guide Classify The Printed Text]] — decide which pattern each clause uses
 4. Then implement only the patterns your card needs:
-   - [[04 — Resolve effects|Scheme Guide Resolve Effects]] — text above the `<hr>` (Planning resolve)
-   - [[05 — When-Revealed, Forced, and Passives|Scheme Guide When-Revealed Forced And Passives]]
-   - [[06 — Actions|Scheme Guide Actions]]
-   - [[07 — Reactions|Scheme Guide Reactions]]
+   - [[04 — Resolve effects|Scheme Guide Resolve Effects]]
+   - [[05 — Actions|Scheme Guide Actions]]
+   - [[06 — Reactions|Scheme Guide Reactions]]
+   - [[07 — When Revealed, Forced, and Passives|Scheme Guide When Revealed Forced And Passives]]
    - [[08 — Challenge Actions|Scheme Guide Challenge Actions]]
 5. [[09 — Wiring states and JavaScript|Scheme Guide Wiring States And JavaScript]] — when you added custom states
 6. [[10 — Finish checklist|Scheme Guide Finish Checklist]] — before you call it done

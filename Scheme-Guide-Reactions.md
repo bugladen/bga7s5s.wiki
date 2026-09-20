@@ -1,6 +1,6 @@
-# 07 — Reactions
+﻿# 06 — Reactions
 
-← [[06 — Actions|Scheme Guide Actions]] · [[Index|Implementing a Scheme Card]] · Next: [[08 — Challenge Actions|Scheme Guide Challenge Actions]]
+← [[05 — Actions|Scheme Guide Actions]] · [[Index|Implementing a Scheme Card]] · Next: [[07 — When Revealed, Forced, and Passives|Scheme Guide When Revealed Forced And Passives]]
 
 A **Reaction** / **City Reaction** prompts the player after something happens. On Schemes, the shape matches Character Reactions (`CardReaction`) — with one important lifecycle note.
 
@@ -129,5 +129,5 @@ Reference: `Reaction_03017`.
 
 ## Next
 
-Challenge Actions → [[08 — Challenge Actions|Scheme Guide Challenge Actions]]  
-Or wiring → [[09 — Wiring|Scheme Guide Wiring States And JavaScript]]
+When Revealed / Forced / Passives → [[07 — When Revealed, Forced, and Passives|Scheme Guide When Revealed Forced And Passives]]  
+Or jump to [[08 — Challenge Actions|Scheme Guide Challenge Actions]] / [[09 — Wiring|Scheme Guide Wiring States And JavaScript]]
