@@ -14,6 +14,8 @@ Below are instructions for implementing new cards for the _7th Sea: City of Five
 
 [[Implementing a Character Card]]
 
+[[Implementing a CityCharacter Card]]
+
 [[Implementing an Attachment Card]]
 
 [[Implementing a Risk Card]]
