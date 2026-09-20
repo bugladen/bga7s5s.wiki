@@ -16,7 +16,7 @@ If the Action **issues a challenge**, also read [[08 — Challenges|CityCharacte
 | **`CharacterAction`** | A Character (including CityCharacter) performs an ability and **stays** |
 | `EventCityAction` | A city **event** card that is typically **discarded** after use |
 
-Penya does not discard herself when she uses her City Action. Copy `Action_03cd01`, not an event-card Action.
+Penya does not discard himself when he uses his City Action. Copy `Action_03cd01`, not an event-card Action.
 
 ## Wire it on the card class
 

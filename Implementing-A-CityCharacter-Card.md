@@ -26,7 +26,7 @@ CityCharacters are **not** faction-deck Characters and **not** Leaders.
 
 **In plain English:** if the printed card is a *person* with Resolve / Combat / Finesse / Influence, a Wealth cost to hire them from the city, and they can fight once controlled — you are writing a CityCharacter.
 
-**Penya** is the classic example: she sits in the city until someone pays her Wealth cost, then she becomes a normal Character under that player's control (with her special Forced and Action still active while relevant).
+**Penya** is the classic example: he sits in the city until someone pays his Wealth cost, then he becomes a normal Character under that player's control (with his special Forced and Action still active while relevant).
 
 ## What you will build
 
@@ -65,7 +65,7 @@ Not every CityCharacter needs every piece. A Forced-only hireling may be mostly 
 2. **Classify before you code.** Read every sentence of the printed Text and map it to a pattern first.
 3. **CityCharacter is still a Character.** Stats, wounds, attachments, and Techniques work like any Character. You add city-deck fields (`WealthCost`, `Negotiable`, `CityCardNumber`) and city-scope gates.
 4. **"City Action" on a faction Character ≠ CityCharacter.** The word *City* on an ability means "must be at a city location." Aldo's City Action still `extends Character`. Your stub must say `extends CityCharacter`.
-5. **City Action on a CityCharacter uses `CharacterAction`, not `EventCityAction`.** EventCityAction is for one-shot city events that discard themselves. Penya stays in play / in the deck after her Action.
+5. **City Action on a CityCharacter uses `CharacterAction`, not `EventCityAction`.** EventCityAction is for one-shot city events that discard themselves. Penya stays in play / in the deck after his Action.
 6. **Always call `parent::handleEvent($event)` first** when you override `handleEvent` — base Character logic still needs to run.
 7. **Do not call `initializeFaction(...)`.** CityCharacters are not faction-deck cards.
 

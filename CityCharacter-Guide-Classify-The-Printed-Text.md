@@ -42,7 +42,7 @@ Before writing code, split the card Text into clauses and assign each clause a *
 
 City Actions **on a CityCharacter** use `CharacterAction`.
 
-`EventCityAction` is for city **event** cards that discard after use. Using it for Penya would treat her like a one-shot event — wrong.
+`EventCityAction` is for city **event** cards that discard after use. Using it for Penya would treat him like a one-shot event — wrong.
 
 ### "Would be wounded" vs "When wounded"
 
@@ -51,7 +51,7 @@ City Actions **on a CityCharacter** use `CharacterAction`.
 | **would be** wounded | `EventCharacterBeingWounded` | Often set `$event->canceled = true` (wound never lands) |
 | **is / has been** wounded | `EventCharacterWounded` | Wound already applied; react after |
 
-Penya uses "would be" — she cancels the wound, then Forced fires.
+Penya uses "would be" — he cancels the wound, then Forced fires.
 
 ### "Participates in a duel" vs "Is challenged"
 
@@ -60,7 +60,7 @@ Penya uses "would be" — she cancels the wound, then Forced fires.
 | Participates in a duel | `EventDuelStarted` (after the duel actually starts) |
 | Is challenged | `EventChallengeIssued` (before accept/refuse) |
 
-A rejected challenge must **not** fire Penya's Forced — that is why she uses `EventDuelStarted`.
+A rejected challenge must **not** fire Penya's Forced — that is why he uses `EventDuelStarted`.
 
 ### "Opposing"
 
